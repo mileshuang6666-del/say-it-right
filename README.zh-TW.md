@@ -1,4 +1,4 @@
-# Be Pro
+# Rename It
 
 [![English](https://img.shields.io/badge/English-DCE1EA?style=for-the-badge)](README.md) [![繁體中文](https://img.shields.io/badge/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-18202C?style=for-the-badge)](README.zh-TW.md)
 
@@ -39,14 +39,14 @@
 npx skills add mileshuang6666-del/pro-terms-coach
 ```
 
-不會用終端機：下載 [SKILL.md](skills/be-pro/SKILL.md)，在 Claude 裡上傳成 skill。
+不會用終端機：下載 [SKILL.md](skills/rename-it/SKILL.md)，在 Claude 裡上傳成 skill。
 
 不用記指令，照平常的講法說就好。
 
 **想讓它更穩定出現？** 要不要用 skill 是 AI 自己判斷的，偶爾會漏掉。把這句貼到 Claude 的個人指示，或 Claude Code 的 `CLAUDE.md`：
 
 ```text
-當我用白話描述想做的效果、卻沒講出專業名詞時，先用 be-pro 跟我確認再開始做。
+當我用白話描述想做的效果、卻沒講出專業名詞時，先用 rename-it 跟我確認再開始做。
 ```
 
 ## 對照範例
