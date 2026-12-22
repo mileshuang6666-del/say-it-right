@@ -34,7 +34,7 @@ You say "yes", or point at the line that's wrong. Next time, you can just ask fo
 ## Install
 
 ```bash
-npx skills add mileshuang6666-del/pro-terms-coach
+npx skills add mileshuang6666-del/say-it-right
 ```
 
 No terminal? Download [SKILL.md](skills/say-it-right/SKILL.md) and upload it as a skill in the Claude app.

@@ -36,7 +36,7 @@
 ## 安裝
 
 ```bash
-npx skills add mileshuang6666-del/pro-terms-coach
+npx skills add mileshuang6666-del/say-it-right
 ```
 
 不會用終端機：下載 [SKILL.md](skills/say-it-right/SKILL.md)，在 Claude 裡上傳成 skill。
