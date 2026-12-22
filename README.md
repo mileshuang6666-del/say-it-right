@@ -41,6 +41,12 @@ No terminal? Download [SKILL.md](skills/pro-terms-coach/SKILL.md) and upload it 
 
 There is no command to remember. Describe what you want in your own words.
 
+**Want it to kick in more reliably?** The AI decides when to use a skill, so it can occasionally miss one. Paste this into your personal instructions in Claude, or into `CLAUDE.md` for Claude Code:
+
+```text
+When I describe an effect in everyday words without naming the technique, use pro-terms-coach to confirm it with me before you start.
+```
+
 ## What it sounds like
 
 | You say | It's called |

@@ -43,6 +43,12 @@ npx skills add mileshuang6666-del/pro-terms-coach
 
 不用記指令，照平常的講法說就好。
 
+**想讓它更穩定出現？** 要不要用 skill 是 AI 自己判斷的，偶爾會漏掉。把這句貼到 Claude 的個人指示，或 Claude Code 的 `CLAUDE.md`：
+
+```text
+當我用白話描述想做的效果、卻沒講出專業名詞時，先用 pro-terms-coach 跟我確認再開始做。
+```
+
 ## 對照範例
 
 | 你說的 | 專業名詞 |
