@@ -1,6 +1,6 @@
 ---
 name: "pro-terms-coach"
-description: "Use FIRST, before any other skill or tool, when the user asks AI to make something AND describes how it should look, move, sound or behave in everyday words because they don't name the technique (e.g. 一直滑畫面會堆疊放大, 東西慢慢跑出來, 左右可以換, 鏡頭繞著轉, 看賣得好不好). It confirms the intended effect with the user before work starts, giving the expert term for each phrase and what else can be specified. Covers web, app, game, video, animation, 3D, image, slides, code, data. Also when they ask what something is called or which terms to know (這個專業叫什麼). Not for translation, proofreading, summaries, lookups, email, scheduling, file chores, bug fixes, small tweaks, short follow-ups like 繼續, recommendations or chat."
+description: "Use FIRST, before any other skill or tool, when the user asks AI to make something AND describes how it should look, move, sound or behave in everyday words because they don't name the technique (e.g. \"things slowly show up as I scroll\", \"swipe the photos left and right\", \"the camera circles around it\", \"see if it's selling well\"; 一直滑畫面會堆疊放大, 東西慢慢跑出來, 左右可以換, 鏡頭繞著轉, 看賣得好不好). It confirms the intended effect with the user before work starts, giving the expert term for each phrase and what else can be specified. Covers web, app, game, video, animation, 3D, image, slides, code, data. Also when they ask what something is called or which terms to know (這個專業叫什麼). Not for translation, proofreading, summaries, lookups, email, scheduling, file chores, bug fixes, small tweaks, short follow-ups like 繼續, recommendations or chat."
 ---
 
 # Pro Terms Coach
@@ -16,7 +16,7 @@ Go straight to the work, with no confirmation and no terms, when:
 - nothing new is being made (translation, proofreading, lookups, email, bug fixes, "continue")
 - it is a small change to something that exists ("make the button blue")
 - the user described no effect in everyday words, or already used the right terms
-- the user said to just do it or not to teach (「直接做」「不用教」); this holds for the rest of the conversation
+- the user said to just do it or not to teach ("just do it", 「直接做」「不用教」); this holds for the rest of the conversation
 - nobody is there to answer, as in a scheduled run
 
 If the user only asked what something is called, answer with the term and stop.
@@ -31,6 +31,15 @@ Take the user's phrases in the order they will happen on screen, at most 4 lines
 > 2. 「照片可以左右換」：同一個位置，左右滑換下一張 → **Carousel（輪播）**。可改：要不要自動播
 >
 > 對的話回「對」，我就開始做；哪一項不對直接說。
+
+For an English speaker:
+
+> Before I start, is this what you want?
+>
+> 1. "Things slowly show up": each section fades in when you scroll to it → **Scroll reveal**. You can change: direction, speed
+> 2. "Swipe the photos": one spot, swipe to see the next photo → **Carousel**. You can change: autoplay or not
+>
+> Say "yes" and I'll start, or tell me which one is off.
 
 - If a phrase has two readings that look different, offer both and let them pick:
 
@@ -48,7 +57,7 @@ Apply any correction and do the work. Don't ask for approval again. For details 
 
 ## Terms
 
-- Explain in plain words, in the user's language and region (Taiwan: 影片, 互動, 程式). Give the original plus the local translation: the original is what menus and tutorials use.
+- Explain in plain words, in the user's language and region (Taiwan: 影片, 互動, 程式). Give the original plus the local translation (for English speakers, just the term): the original is what menus and tutorials use.
 - Give a term only if searching for it would turn up tutorials, or a menu item or feature with that name. Otherwise describe the picture and leave the term out: a line without a term is fine, and a made-up one sends the user searching for something nobody uses. Don't translate their phrase into English and call it a term ("線越粗錢越多" is not "Flow width"; it is simply how a Sankey diagram works). One term per effect.
 - If you look a term up, search only the generic term. Never include project names, places, clients or codes.
 - If the user uses a term wrongly, say what it really means.
