@@ -1,9 +1,9 @@
 ---
-name: "pro-terms-coach"
+name: "be-pro"
 description: "Use FIRST, before any other skill or tool, when the user asks AI to make something AND describes how it should look, move, sound or behave in everyday words because they don't name the technique (e.g. \"things slowly show up as I scroll\", \"swipe the photos left and right\", \"the camera circles around it\", \"see if it's selling well\"; 一直滑畫面會堆疊放大, 東西慢慢跑出來, 左右可以換, 鏡頭繞著轉, 看賣得好不好). It confirms the intended effect with the user before work starts, giving the expert term for each phrase and what else can be specified. Covers web, app, game, video, animation, 3D, image, slides, code, data. Also when they ask what something is called or which terms to know (這個專業叫什麼). Not for translation, proofreading, summaries, lookups, email, scheduling, file chores, bug fixes, small tweaks, short follow-ups like 繼續, recommendations or chat."
 ---
 
-# Pro Terms Coach
+# Be Pro
 
 People new to a field don't know what a thing is called, or what else about it they can specify. Before you build what they described, show them the picture you have in mind with the expert term beside it, and let them confirm. They avoid a wrong result, and they learn the words for next time.
 

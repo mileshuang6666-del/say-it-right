@@ -1,4 +1,4 @@
-# Pro Terms Coach
+# Be Pro
 
 [![English](https://img.shields.io/badge/English-18202C?style=for-the-badge)](README.md) [![繁體中文](https://img.shields.io/badge/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-DCE1EA?style=for-the-badge)](README.zh-TW.md)
 
@@ -37,14 +37,14 @@ You say "yes", or point at the line that's wrong. Next time, you can just ask fo
 npx skills add mileshuang6666-del/pro-terms-coach
 ```
 
-No terminal? Download [SKILL.md](skills/pro-terms-coach/SKILL.md) and upload it as a skill in the Claude app.
+No terminal? Download [SKILL.md](skills/be-pro/SKILL.md) and upload it as a skill in the Claude app.
 
 There is no command to remember. Describe what you want in your own words.
 
 **Want it to kick in more reliably?** The AI decides when to use a skill, so it can occasionally miss one. Paste this into your personal instructions in Claude, or into `CLAUDE.md` for Claude Code:
 
 ```text
-When I describe an effect in everyday words without naming the technique, use pro-terms-coach to confirm it with me before you start.
+When I describe an effect in everyday words without naming the technique, use be-pro to confirm it with me before you start.
 ```
 
 ## What it sounds like
@@ -59,6 +59,17 @@ When I describe an effect in everyday words without naming the technique, use pr
 | Lines that get thicker where more money flows | Sankey diagram |
 
 It works for web, apps, games, video, animation, 3D, images, slides, code and data.
+
+## Does it help?
+
+In a simulated test of 100 made-up requests, an AI with this skill matched what the person had in mind better than the same AI without it:
+
+| | With | Without |
+|---|---|---|
+| Read an ambiguous phrase the right way | 86% | 60% |
+| Read it the wrong way | 7% | 28% |
+
+The users and the judges were AI too, and plans were compared, not finished work. Web pages showed no clear gain. [Method, data and limits](evals/README.md)
 
 ## When it stays quiet
 

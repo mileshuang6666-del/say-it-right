@@ -1,4 +1,4 @@
-# Pro Terms Coach
+# Be Pro
 
 [![English](https://img.shields.io/badge/English-DCE1EA?style=for-the-badge)](README.md) [![繁體中文](https://img.shields.io/badge/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-18202C?style=for-the-badge)](README.zh-TW.md)
 
@@ -39,14 +39,14 @@
 npx skills add mileshuang6666-del/pro-terms-coach
 ```
 
-不會用終端機：下載 [SKILL.md](skills/pro-terms-coach/SKILL.md)，在 Claude 裡上傳成 skill。
+不會用終端機：下載 [SKILL.md](skills/be-pro/SKILL.md)，在 Claude 裡上傳成 skill。
 
 不用記指令，照平常的講法說就好。
 
 **想讓它更穩定出現？** 要不要用 skill 是 AI 自己判斷的，偶爾會漏掉。把這句貼到 Claude 的個人指示，或 Claude Code 的 `CLAUDE.md`：
 
 ```text
-當我用白話描述想做的效果、卻沒講出專業名詞時，先用 pro-terms-coach 跟我確認再開始做。
+當我用白話描述想做的效果、卻沒講出專業名詞時，先用 be-pro 跟我確認再開始做。
 ```
 
 ## 對照範例
@@ -61,6 +61,17 @@ npx skills add mileshuang6666-del/pro-terms-coach
 | 錢流越多，線越粗的圖 | Sankey diagram（桑基圖） |
 
 網頁、App、遊戲、影片、動畫、3D、圖片、簡報、程式、數據都能用。
+
+## 有用嗎？
+
+我們用 100 個虛構的需求做模擬測試，同一個 AI 有裝和沒裝的差別：
+
+| | 有裝 | 沒裝 |
+|---|---|---|
+| 一句話有兩種意思時，猜對 | 86% | 60% |
+| 完全理解錯 | 7% | 28% |
+
+使用者和評審也都是 AI 扮的，比的是「準備怎麼做」，不是成品。網頁類看不出明顯差別。[測法、資料與限制](evals/README.md)
 
 ## 什麼時候不會出現
 
