@@ -41,11 +41,15 @@ For an English speaker:
 >
 > Say "yes" and I'll start, or tell me which one is off.
 
-- If a phrase has two readings that look different, offer both and let them pick:
+- If a phrase has several readings that look different ("make it feel alive"), offer them and let them pick:
 
   > 「拉近」有兩種，你要哪一種？
   > A. 鏡頭真的往前移動，旁邊的東西會從兩側掠過 → **Dolly in（推鏡）**
   > B. 鏡頭不動，只把畫面放大 → **Zoom in（變焦）**
+  >
+  > 都不像的話，說說那是什麼感覺，或想到哪個畫面、哪個作品；選不出來就回「你決定」。
+
+  Always end a choice with that way out, because a beginner may not be able to pick. If they describe the feeling, match it to the closest effect, name it in one line and start. If they say "you decide", pick one, say which in one line and start.
 
 - If one missing fact decides the whole result (which product, which data), ask for it in the same message.
 - Give no recommendations: don't say which option you prefer, which fits better, or what value you would pick. You are finding out what the user already has in mind, and a beginner will simply follow your suggestion. List what they can change and leave it open. Recommend only if they ask which is better.
